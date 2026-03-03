@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ACERO Digital | Premier Digital Marketing for Contractors</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1e293b",
+                        "accent": "#d4af37",
+                        "background-light": "#f8fafc",
+                        "background-dark": "#0f172a",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom Utilities for Glassmorphism & Parallax */
+        .glass-header {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(226, 232, 240, 0.6);
+        }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+
+        .perspective-1000 {
+            perspective: 1000px;
+        }
+
+        .card-hover-3d {
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+            transform-style: preserve-3d;
+        }
+
+        .card-hover-3d:hover {
+            transform: translateY(-8px) rotateX(2deg);
+            box-shadow: 0 20px 40px -10px rgba(30, 58, 95, 0.15);
+        }
+
+        .hero-parallax {
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        /* Scroll Animation Utility */
+        .reveal-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        
+        .reveal-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Smooth Anchor Scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<!-- 1. STICKY HEADER -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200 dark:border-slate-800 px-6 md:px-20 py-4 bg-white dark:bg-slate-900 sticky top-0 z-50">
+<div class="flex items-center gap-4 text-primary dark:text-slate-100">
+<div class="size-8 text-accent">
+<span class="material-symbols-outlined text-4xl">shield_with_heart</span>
+</div>
+<h2 class="text-xl font-bold leading-tight tracking-[-0.015em]">ACERO Digital</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8 items-center">
+<div class="flex items-center gap-9">
+<a class="text-slate-700 dark:text-slate-300 text-sm font-medium hover:text-accent" href="#">Services</a>
+<a class="text-slate-700 dark:text-slate-300 text-sm font-medium hover:text-accent" href="#">Case Studies</a>
+<a class="text-slate-700 dark:text-slate-300 text-sm font-medium hover:text-accent" href="#">About</a>
+<a class="text-slate-700 dark:text-slate-300 text-sm font-medium hover:text-accent" href="#">Audit</a>
+</div>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center rounded-lg h-10 px-6 bg-primary text-white text-sm font-bold hover:bg-slate-800 border border-accent/30">
+<span>Free Audit</span>
+</button>
+</div>
+</header>
+<!-- 2. HERO SECTION -->
+<section class="relative min-h-screen pt-32 pb-20 flex items-center justify-center overflow-hidden bg-slate-50">
+<!-- Background Elements -->
+<div class="absolute inset-0 bg-grid-pattern bg-[length:40px_40px] opacity-[0.4]"></div>
+<!-- Gradient Overlay -->
+<div class="absolute inset-0 bg-gradient-to-b from-white via-transparent to-slate-50 pointer-events-none"></div>
+<div class="container max-w-7xl mx-auto px-6 relative z-10 grid lg:grid-cols-2 gap-16 items-center">
+<div class="space-y-8 reveal-on-scroll">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/5 border border-primary/10">
+<span class="flex h-2 w-2 rounded-full bg-accent animate-pulse"></span>
+<span class="text-xs font-bold text-primary uppercase tracking-wide">Accepting New Partners for Q4</span>
+</div>
+<h1 class="text-5xl lg:text-7xl font-black text-primary leading-[1.1] tracking-tight">
+                    More Booked Jobs. <br/>
+<span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-primary-light">Less Wasted Budget.</span>
+</h1>
+<p class="text-lg text-slate-600 max-w-xl leading-relaxed">
+                    Stop chasing bad leads. We specialize in high-ROI digital marketing systems exclusively for HVAC, Plumbing, and Roofing contractors.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 pt-4">
+<a class="flex items-center justify-center h-14 px-8 bg-primary hover:bg-primary-dark text-white text-base font-bold rounded-lg shadow-xl shadow-primary/30 transition-all duration-300 hover:scale-105" href="#audit">
+                        Book Your Free Strategy Call
+                    </a>
+<a class="flex items-center justify-center h-14 px-8 bg-white border border-slate-200 hover:border-primary/30 text-primary text-base font-bold rounded-lg shadow-sm hover:shadow-md transition-all duration-300 group" href="#results">
+<span>View Our Results</span>
+<span class="material-symbols-outlined ml-2 text-lg group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+<div class="flex items-center gap-4 pt-4 text-sm font-medium text-slate-500">
+<div class="flex -space-x-3">
+<img alt="Client Avatar" class="w-10 h-10 rounded-full border-2 border-white object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZbvcxWy2LroG0eoEzeQsZf44-6cS9kumQQ-nYlmq7VtBnpqnrDpN4mEJQFgSVMUYxKRyV41yKSCaNWEhywCMw-arUU9gQQo_33il0reLBDyoxtkjv4cGbLKUMAZRuTe80zAYkbH2erGdSwX7Vi0v9U1Ab5Zz8drlA2CM0FD2fR_uEwweQhdcAxpvK3RUOjFYZAv5p1c2oHNBhJKhxLCrUZQukZcmHGuUzadpBIeseuFtdKvnK7uewwRSIq8gTz4mqCfZbt73SEvk"/>
+<img alt="Client Avatar" class="w-10 h-10 rounded-full border-2 border-white object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuVESWY3xF1e4HOJi3ZhwXxF-ZKeEoltif8rm_v_htUTCkdj4mnp8rMCe1ZlDsgNUYi6M1q_wNIreuEagjFC8axOFJXd1Z9rmRB9BbZLeSzw9y3EVjjSjfwa0IkxxX7LJKDHasI8FUMEq14_fwuE38n9-4KvXoEGQMoejjPGBxkvrzW6GbexGgeL-kXvRuWp05dafiSXTIt4QpeBalyPg_PtwvJvYJ5tOd6sHfJSsrYQAvVguu5orlpgqU6nmmbxOWixlT9uflw6w"/>
+<img alt="Client Avatar" class="w-10 h-10 rounded-full border-2 border-white object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBC40WrpBOmkoPQ2sLbPNhFiR7Hbt9OgrhZDIaKAKag1ueKUXwKa5k6LXTq7szsG9w52wXRse0Kv73x3fkowU24qa3z0HvIjes_4RlBPaROYMqoIXBfqBxAkJVCS01AMAc4q70JEo9hzORrvGlETXQSwVciMf3ZNt8FgwC05OHXZ5oqnd2p3HEnYtYrxX1r5MCgIJMgw04KX-5kwuzgE4gK5v2WPEAWXpZM_9r6oSIeqHq4yv-xTcWGZsEtYZ1RujAo1qdDGR6T81Y"/>
+</div>
+<span>Trusted by 150+ Contractors</span>
+</div>
+</div>
+<div class="relative reveal-on-scroll delay-200 hidden lg:block perspective-1000">
+<!-- Decorative Elements -->
+<div class="absolute -top-12 -right-12 w-64 h-64 bg-accent/10 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-12 -left-12 w-64 h-64 bg-primary/10 rounded-full blur-3xl"></div>
+<!-- Hero Image Composition -->
+<div class="relative rounded-2xl overflow-hidden shadow-2xl border border-white/50 rotate-y-12 hover:rotate-0 transition-transform duration-700 ease-out">
+<img alt="Professional HVAC technician working on a modern unit with digital tablet" class="w-full h-auto object-cover transform hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpnN-HJgjOZcRALnra83wT5QJB3vEM3vTBMlkv1eUx5A1Oo8rjELyIfnFmm6X3-YIMxX5VcTZGxKDtItKxAYgJzGEOvsxcGwOxImpg8qLxvbOBBj4Ak06Iu4I4E12G2gGXfY_fcziXouQdmKZKPDYTHceEV3vjc-QZsWbU7tu6p255yh97pAI9cZoLL8HZyaaj1ln922YW3rvvRQ-0l0MYUUNZWQ1E-U8_S23fyv0LKDPdB6gPbi0CqipBSxy42bJzu-Wq_lLZlM0"/>
+<!-- Floating Card 1 -->
+<div class="absolute top-8 right-8 glass-card p-4 rounded-xl shadow-lg animate-float">
+<div class="flex items-center gap-3">
+<div class="bg-green-100 text-green-700 p-2 rounded-lg">
+<span class="material-symbols-outlined text-xl">trending_up</span>
+</div>
+<div>
+<p class="text-xs text-slate-500 font-semibold uppercase">Monthly Revenue</p>
+<p class="text-primary font-bold text-lg">+$42,500</p>
+</div>
+</div>
+</div>
+<!-- Floating Card 2 -->
+<div class="absolute bottom-8 left-8 glass-card p-4 rounded-xl shadow-lg animate-float" style="animation-delay: 2s;">
+<div class="flex items-center gap-3">
+<div class="bg-primary/10 text-primary p-2 rounded-lg">
+<span class="material-symbols-outlined text-xl">call</span>
+</div>
+<div>
+<p class="text-xs text-slate-500 font-semibold uppercase">Qualified Leads</p>
+<p class="text-primary font-bold text-lg">84 this week</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. TRUST BAR -->
+<section class="py-10 bg-white border-y border-slate-100">
+<div class="max-w-7xl mx-auto px-6">
+<p class="text-center text-slate-400 text-sm font-semibold uppercase tracking-wider mb-8">Integrated with the platforms that matter</p>
+<div class="flex flex-wrap justify-center items-center gap-8 md:gap-16 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+<!-- Logos using text/icons for demo purposes -->
+<div class="flex items-center gap-2 text-xl font-bold text-slate-700"><span class="material-symbols-outlined">search</span> Google Ads</div>
+<div class="flex items-center gap-2 text-xl font-bold text-slate-700"><span class="material-symbols-outlined">public</span> Meta</div>
+<div class="flex items-center gap-2 text-xl font-bold text-slate-700"><span class="material-symbols-outlined">build</span> ServiceTitan</div>
+<div class="flex items-center gap-2 text-xl font-bold text-slate-700"><span class="material-symbols-outlined">house</span> Housecall Pro</div>
+</div>
+</div>
+</section>
+<!-- 4. INDUSTRIES WE SERVE -->
+<section class="py-24 bg-slate-50" id="industries">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16 reveal-on-scroll">
+<h2 class="text-primary text-sm font-bold uppercase tracking-widest mb-3">Industries</h2>
+<h3 class="text-3xl md:text-5xl font-black text-primary mb-4">Specialized Growth for the Trades</h3>
+<p class="text-slate-600 max-w-2xl mx-auto">We don't do e-commerce. We don't do restaurants. We only build systems for home service contractors.</p>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 perspective-1000">
+<!-- Card 1: HVAC -->
+<div class="group relative h-96 rounded-2xl overflow-hidden card-hover-3d cursor-pointer reveal-on-scroll delay-100">
+<img alt="HVAC technician inspecting outdoor unit" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAogmh_1jEUrgeec58yFcXvlA-peqqfbJwmeMMOjjjb-7rHAYuLpCjqiKuYeiaAZbI1B7MZHC_7Qejilwf8lOfFlVUY4kguQZJPsCsb_WH062PQh1qDWmElARK6OFZg04hK4lM8-ObqzezTuKP0V3-i2rCiGglosTABJ3sfMoacAnFir-mMY1yoOYY0mDD-C7zQkoKoixFkK8mUy8WmlbFggdphg-J3mxz1eyb_AsejEFKSm62s1kCmabdOdmZvVrrzhrJtZyt__2M"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<div class="flex items-center gap-3 mb-2">
+<span class="bg-accent text-primary p-1.5 rounded text-xs font-bold">HVAC</span>
+</div>
+<h4 class="text-2xl font-bold text-white mb-2">Heating &amp; Cooling</h4>
+<p class="text-slate-200 text-sm opacity-0 transform translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+                            Dominate local search for AC repair, furnace installation, and seasonal tune-ups.
+                        </p>
+</div>
+</div>
+<!-- Card 2: Plumbing -->
+<div class="group relative h-96 rounded-2xl overflow-hidden card-hover-3d cursor-pointer reveal-on-scroll delay-200">
+<img alt="Plumber fixing a sink pipe with wrench" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0Ir9jxSJfJ17IF6F_e1EpnkQOVXMgOptBapRQe4mOOvBpbhow8aa82ltPTbjoR2NmXbd_L8dJQumADxc6IHXHzoeEVJpxPeNM1aCE12tYmBdGX8aLVTI_0QPgFxDX-_stqkvnyJnCkqB0alb-gheiQP4qLWMAcKuK6_fk0_GKpIWZJm76Q1fJYG12JydS09CntHRX2jmdTwJJasiZzrD3R2cVSV6lVV1CtkcpRamSBe766_551JPf8Oa-p-ezbtAdo-MLGr9JUl8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<div class="flex items-center gap-3 mb-2">
+<span class="bg-accent text-primary p-1.5 rounded text-xs font-bold">PLUMBING</span>
+</div>
+<h4 class="text-2xl font-bold text-white mb-2">Plumbing &amp; Drains</h4>
+<p class="text-slate-200 text-sm opacity-0 transform translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+                            Capture high-value jobs like water heater replacements and re-piping projects.
+                        </p>
+</div>
+</div>
+<!-- Card 3: Roofing -->
+<div class="group relative h-96 rounded-2xl overflow-hidden card-hover-3d cursor-pointer reveal-on-scroll delay-300">
+<img alt="Roofer installing shingles on a residential roof" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWpWSrHobOET-5T1WY08ULg2u_QCfKO9W_FRx-C9yAkR31KnHN9tjWga5YHbOlViC7YTFF-vErG4sTlH2I2Er9VUyUUvGpbQ8GNWDthzJKl5NUrr-_Cq5QiEZW3EhFj9BLoJp28exCFfnBnRCmYhtinePx09kAQLLg9M41Qh9qHt8eYq_EU1aKCz_7Zc1Amg6MUNgg8EnB-gZAC70Hl5zeM4N3UFOc1KuDU0J728sbDZL6Thp3UAylQOEJOm1JBJbfSGdFY6rVD90"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<div class="flex items-center gap-3 mb-2">
+<span class="bg-accent text-primary p-1.5 rounded text-xs font-bold">ROOFING</span>
+</div>
+<h4 class="text-2xl font-bold text-white mb-2">Roofing &amp; Exteriors</h4>
+<p class="text-slate-200 text-sm opacity-0 transform translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+                            Storm damage leads and full roof replacement jobs delivered directly to your CRM.
+                        </p>
+</div>
+</div>
+<!-- Card 4: Electrical -->
+<div class="group relative h-96 rounded-2xl overflow-hidden card-hover-3d cursor-pointer reveal-on-scroll delay-400 md:col-span-2 lg:col-span-3">
+<img alt="Electrician checking circuit breaker panel" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHGTm4J0tI_gnYKK-KDP5cs_jUu8tq2aw8-tB9VW4RdFemXonxSCpLWLmMAKuyBmBDWaoshPo3usuUByGU_MORHAYaIXPn9I2yD2MsPUEHLsYh2ZnRK2m1ZzRqnydfXYaVWou1c0dzFxnT-qiuyItiFc-VOjOopFJDKSqQ0Rx1LACe9pX7K7bRQOxZLrG9XMBPK95kEmPJz-I0lomBLiPNlYEQqxSkXWPNdVN8K_rAOBz5nrB3LCV1BvDPBKIrCXFbsqrZsdJtbc4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full flex flex-col items-start justify-end h-full">
+<div class="flex items-center gap-3 mb-2">
+<span class="bg-accent text-primary p-1.5 rounded text-xs font-bold">ELECTRICAL</span>
+</div>
+<h4 class="text-2xl font-bold text-white mb-2">Electrical Services</h4>
+<p class="text-slate-200 text-sm max-w-lg opacity-0 transform translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+                            From panel upgrades to generator installs, we target homeowners looking for safety and modern electrical solutions.
+                        </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. SERVICES OVERVIEW -->
+<section class="py-24 bg-white relative overflow-hidden" id="services">
+<div class="absolute top-0 right-0 w-1/3 h-full bg-slate-50 skew-x-12 transform origin-top-right z-0"></div>
+<div class="max-w-7xl mx-auto px-6 relative z-10">
+<div class="mb-16 reveal-on-scroll">
+<h2 class="text-primary text-sm font-bold uppercase tracking-widest mb-3">Our Expertise</h2>
+<h3 class="text-3xl md:text-5xl font-black text-primary mb-4">Complete Digital Dominance</h3>
+</div>
+<div class="grid gap-6">
+<!-- Service 1 -->
+<div class="group bg-white border border-slate-200 p-8 rounded-2xl hover:border-primary/50 hover:shadow-xl hover:shadow-primary/10 transition-all duration-300 reveal-on-scroll">
+<div class="flex flex-col md:flex-row gap-6 md:items-center">
+<div class="h-16 w-16 bg-blue-50 text-primary rounded-xl flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">ads_click</span>
+</div>
+<div class="flex-1">
+<h4 class="text-xl font-bold text-primary mb-2">Paid Advertising (PPC &amp; LSA)</h4>
+<p class="text-slate-600">Precision-targeted campaigns on Google and Facebook that put your business in front of homeowners the moment they need help.</p>
+</div>
+<a class="text-primary font-bold flex items-center gap-1 group-hover:translate-x-2 transition-transform" href="#">
+                            Learn More <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Service 2 -->
+<div class="group bg-white border border-slate-200 p-8 rounded-2xl hover:border-primary/50 hover:shadow-xl hover:shadow-primary/10 transition-all duration-300 reveal-on-scroll delay-100">
+<div class="flex flex-col md:flex-row gap-6 md:items-center">
+<div class="h-16 w-16 bg-blue-50 text-primary rounded-xl flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">troubleshoot</span>
+</div>
+<div class="flex-1">
+<h4 class="text-xl font-bold text-primary mb-2">Search Engine Optimization (SEO)</h4>
+<p class="text-slate-600">Dominate the "near me" searches. We build authority for your website so you own the organic map pack in your service area.</p>
+</div>
+<a class="text-primary font-bold flex items-center gap-1 group-hover:translate-x-2 transition-transform" href="#">
+                            Learn More <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Service 3 -->
+<div class="group bg-white border border-slate-200 p-8 rounded-2xl hover:border-primary/50 hover:shadow-xl hover:shadow-primary/10 transition-all duration-300 reveal-on-scroll delay-200">
+<div class="flex flex-col md:flex-row gap-6 md:items-center">
+<div class="h-16 w-16 bg-blue-50 text-primary rounded-xl flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">laptop_mac</span>
+</div>
+<div class="flex-1">
+<h4 class="text-xl font-bold text-primary mb-2">High-Conversion Web Design</h4>
+<p class="text-slate-600">Websites built to convert visitors into booked jobs. Fast loading, mobile-optimized, and integrated with your booking software.</p>
+</div>
+<a class="text-primary font-bold flex items-center gap-1 group-hover:translate-x-2 transition-transform" href="#">
+                            Learn More <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Service 4 -->
+<div class="group bg-white border border-slate-200 p-8 rounded-2xl hover:border-primary/50 hover:shadow-xl hover:shadow-primary/10 transition-all duration-300 reveal-on-scroll delay-300">
+<div class="flex flex-col md:flex-row gap-6 md:items-center">
+<div class="h-16 w-16 bg-blue-50 text-primary rounded-xl flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">mail</span>
+</div>
+<div class="flex-1">
+<h4 class="text-xl font-bold text-primary mb-2">Database Reactivation &amp; Email</h4>
+<p class="text-slate-600">Turn your past customers into repeat revenue. We nurture your list to fill slow seasons without spending ad dollars.</p>
+</div>
+<a class="text-primary font-bold flex items-center gap-1 group-hover:translate-x-2 transition-transform" href="#">
+                            Learn More <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. RESULTS/CASE STUDIES -->
+<section class="py-24 bg-primary relative" id="results">
+<!-- Background texture -->
+<div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(#60A5FA 1px, transparent 1px); background-size: 32px 32px;"></div>
+<div class="max-w-7xl mx-auto px-6 relative z-10">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 reveal-on-scroll">
+<div>
+<h2 class="text-accent text-sm font-bold uppercase tracking-widest mb-3">Case Studies</h2>
+<h3 class="text-3xl md:text-5xl font-black text-white">Results That Pay The Bills</h3>
+</div>
+<a class="hidden md:flex items-center text-white border-b border-accent pb-1 hover:text-accent transition-colors" href="#">View All Success Stories</a>
+</div>
+<div class="grid md:grid-cols-2 gap-8">
+<!-- Case Study 1 -->
+<div class="bg-primary-800/50 backdrop-blur-sm border border-white/10 rounded-2xl p-8 hover:bg-primary-800 hover:border-primary/50 transition-all duration-300 reveal-on-scroll">
+<div class="flex justify-between items-start mb-6">
+<div class="bg-white/10 p-2 rounded-lg">
+<span class="material-symbols-outlined text-white">hvac</span>
+</div>
+<span class="text-accent font-bold">+312% Growth</span>
+</div>
+<h4 class="text-2xl font-bold text-white mb-2">Elite Air Conditioning</h4>
+<p class="text-slate-300 mb-6">Scaled from $1.2M to $4.8M in revenue in 18 months through aggressive LSA optimization and a website overhaul.</p>
+<div class="grid grid-cols-2 gap-4 border-t border-white/10 pt-6">
+<div>
+<p class="text-slate-400 text-xs uppercase">Cost Per Lead</p>
+<p class="text-white font-bold text-xl">$24.50</p>
+</div>
+<div>
+<p class="text-slate-400 text-xs uppercase">ROI</p>
+<p class="text-white font-bold text-xl">14.5x</p>
+</div>
+</div>
+</div>
+<!-- Case Study 2 -->
+<div class="bg-primary-800/50 backdrop-blur-sm border border-white/10 rounded-2xl p-8 hover:bg-primary-800 hover:border-primary/50 transition-all duration-300 reveal-on-scroll delay-100">
+<div class="flex justify-between items-start mb-6">
+<div class="bg-white/10 p-2 rounded-lg">
+<span class="material-symbols-outlined text-white">plumbing</span>
+</div>
+<span class="text-accent font-bold">Market Dominance</span>
+</div>
+<h4 class="text-2xl font-bold text-white mb-2">ProFlow Plumbing</h4>
+<p class="text-slate-300 mb-6">Captured 45% of local "emergency plumber" search impression share within 90 days of launch.</p>
+<div class="grid grid-cols-2 gap-4 border-t border-white/10 pt-6">
+<div>
+<p class="text-slate-400 text-xs uppercase">New Calls/Mo</p>
+<p class="text-white font-bold text-xl">+240</p>
+</div>
+<div>
+<p class="text-slate-400 text-xs uppercase">Booking Rate</p>
+<p class="text-white font-bold text-xl">68%</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-8 text-center md:hidden">
+<a class="text-white border-b border-accent pb-1" href="#">View All Success Stories</a>
+</div>
+</div>
+</section>
+<!-- 7. HOW WE WORK (Timeline) -->
+<section class="py-24 bg-slate-50" id="process">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-20 reveal-on-scroll">
+<h2 class="text-primary text-sm font-bold uppercase tracking-widest mb-3">The Process</h2>
+<h3 class="text-3xl md:text-5xl font-black text-primary">Your Roadmap to Market Leadership</h3>
+</div>
+<div class="relative">
+<!-- Connector Line -->
+<div class="hidden md:block absolute top-1/2 left-0 w-full h-1 bg-slate-200 -translate-y-1/2 z-0"></div>
+<div class="grid md:grid-cols-3 gap-12 relative z-10">
+<!-- Step 1 -->
+<div class="bg-white p-8 rounded-2xl shadow-lg border-b-4 border-primary text-center reveal-on-scroll">
+<div class="w-16 h-16 mx-auto bg-primary text-white rounded-full flex items-center justify-center text-2xl font-bold mb-6 ring-8 ring-white">1</div>
+<h4 class="text-xl font-bold text-primary mb-3">Audit &amp; Strategy</h4>
+<p class="text-slate-600 text-sm leading-relaxed">We deep-dive into your current presence, identify wasted spend, and build a custom battle plan for your service area.</p>
+</div>
+<!-- Step 2 -->
+<div class="bg-white p-8 rounded-2xl shadow-lg border-b-4 border-primary text-center reveal-on-scroll delay-200">
+<div class="w-16 h-16 mx-auto bg-primary text-white rounded-full flex items-center justify-center text-2xl font-bold mb-6 ring-8 ring-white">2</div>
+<h4 class="text-xl font-bold text-primary mb-3">Build &amp; Launch</h4>
+<p class="text-slate-600 text-sm leading-relaxed">We deploy high-converting landing pages, set up tracking, and launch precision-targeted ad campaigns.</p>
+</div>
+<!-- Step 3 -->
+<div class="bg-white p-8 rounded-2xl shadow-lg border-b-4 border-accent text-center reveal-on-scroll delay-400">
+<div class="w-16 h-16 mx-auto bg-accent text-primary rounded-full flex items-center justify-center text-2xl font-bold mb-6 ring-8 ring-white">3</div>
+<h4 class="text-xl font-bold text-primary mb-3">Scale &amp; Optimize</h4>
+<p class="text-slate-600 text-sm leading-relaxed">We monitor daily, kill underperforming ads, and scale the winners to maximize your booking volume.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. SOCIAL PROOF -->
+<section class="py-24 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid lg:grid-cols-2 gap-16 items-center">
+<div class="reveal-on-scroll">
+<h2 class="text-3xl md:text-4xl font-black text-primary mb-8">"The only agency that actually understands the trades."</h2>
+<div class="space-y-6">
+<div class="flex gap-4">
+<div class="text-accent text-2xl">★★★★★</div>
+</div>
+<p class="text-lg text-slate-700 italic border-l-4 border-accent pl-6">
+                            "Before ACERO, we were burning $5k a month on leads that never picked up the phone. Within 60 days, our schedule was full, and we had to hire two new techs. They don't just send leads; they send jobs."
+                        </p>
+<div>
+<p class="font-bold text-primary text-lg">Mike Harrison</p>
+<p class="text-slate-500 text-sm">Owner, Harrison Plumbing &amp; Heating</p>
+</div>
+</div>
+<div class="mt-12 flex gap-4">
+<button class="h-12 w-12 rounded-full border border-slate-200 flex items-center justify-center hover:bg-slate-50 hover:border-primary transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button class="h-12 w-12 rounded-full border border-slate-200 flex items-center justify-center hover:bg-slate-50 hover:border-primary transition-colors">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="relative reveal-on-scroll delay-200">
+<div class="aspect-video rounded-2xl overflow-hidden shadow-2xl relative group cursor-pointer">
+<img alt="Contractor giving a thumbs up in front of a service van" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhO2C0eYDfiid7jwuzIH8GnVcgtMf9On1E1CatlvvK7lcwBCt0Nt28NVGCRSCWwaN_KHldxlskrIzg4QBRUJZ7KYgDr0tEfoiNLQXGiacowTGRmmYNYrR0Novo0s7SwuIrVkq9G0lpqznLp36vxD52xtkdeUmnbEC0jUUFpkwMj5zXicUlRQHCnBo3xRAO24KSAqbm-NpK85WqoCAHq9H3aY03NBM3dC94O5cFRekcM70vJqb9ri96LvilItkSx-Z54Wk5--0Ssgc"/>
+<div class="absolute inset-0 bg-black/40 group-hover:bg-black/30 transition-colors flex items-center justify-center">
+<div class="h-20 w-20 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+<span class="material-symbols-outlined text-white text-5xl ml-2">play_arrow</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 9. FINAL CTA -->
+<section class="py-24 bg-primary relative overflow-hidden" id="audit">
+<!-- Abstract Shapes -->
+<div class="absolute -top-24 -left-24 w-96 h-96 bg-white/10 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-24 -right-24 w-96 h-96 bg-accent/20 rounded-full blur-3xl"></div>
+<div class="max-w-4xl mx-auto px-6 text-center relative z-10 reveal-on-scroll">
+<h2 class="text-4xl md:text-5xl font-black text-white mb-6">Stop Guessing. Start Growing.</h2>
+<p class="text-blue-100 text-lg mb-10 max-w-2xl mx-auto">Get a complete digital marketing audit, a competitor analysis, and a 12-month growth roadmap. 100% Free. No obligation.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-4">
+<button class="h-16 px-10 bg-accent hover:bg-yellow-400 text-primary text-lg font-bold rounded-lg shadow-xl shadow-black/20 transition-all transform hover:-translate-y-1">
+                    Book My Free Audit
+                </button>
+<button class="h-16 px-10 bg-transparent border-2 border-white/30 hover:bg-white/10 text-white text-lg font-bold rounded-lg transition-all">
+                    See Pricing
+                </button>
+</div>
+<p class="mt-6 text-blue-200 text-sm font-medium">Limited spots available for Q4 onboarding.</p>
+</div>
+</section>
+<!-- 10. FOOTER -->
+<footer class="bg-primary text-white py-12 px-6 md:px-20 border-t border-white/10">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="md:col-span-2">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-accent">shield_with_heart</span>
+<span class="text-xl font-bold">ACERO Digital</span>
+</div>
+<p class="text-slate-400 max-w-sm mb-6">
+                            The #1 Digital Marketing Agency for Home Service Professionals. We build the growth engines that keep your trucks rolling.
+                        </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-accent transition-colors" href="#"><span class="material-symbols-outlined text-sm">public</span></a>
+<a class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-accent transition-colors" href="#"><span class="material-symbols-outlined text-sm">thumb_up</span></a>
+<a class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-accent transition-colors" href="#"><span class="material-symbols-outlined text-sm">alternate_email</span></a>
+</div>
+</div>
+<div>
+<h4 class="font-bold mb-6 text-accent">Quick Links</h4>
+<ul class="space-y-4 text-sm text-slate-300">
+<li><a class="hover:text-white" href="#">Services</a></li>
+<li><a class="hover:text-white" href="#">Success Stories</a></li>
+<li><a class="hover:text-white" href="#">About Us</a></li>
+<li><a class="hover:text-white" href="#">Free Audit</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6 text-accent">Contact</h4>
+<ul class="space-y-4 text-sm text-slate-300">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-xs">mail</span> hello@acerodigital.com</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-xs">call</span> 1-800-555-0199</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-xs">location_on</span> Austin, TX</li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto mt-12 pt-8 border-t border-white/5 text-center text-xs text-slate-500">
+                    &copy; 2024 ACERO Digital Marketing. All rights reserved. Built for Home Service Growth.
+                </div>
+</footer>
+<!-- Scroll Animation Script -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target); // Only animate once
+                    }
+                });
+            }, observerOptions);
+
+            const elements = document.querySelectorAll('.reveal-on-scroll');
+            elements.forEach(el => observer.observe(el));
+            
+            // Header scroll effect
+            const header = document.querySelector('header');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    header.classList.add('shadow-md');
+                    header.style.background = 'rgba(255, 255, 255, 0.95)';
+                } else {
+                    header.classList.remove('shadow-md');
+                    header.style.background = 'rgba(255, 255, 255, 0.85)';
+                }
+            });
+        });
+    </script>
+</body></html>
